@@ -92,7 +92,22 @@ export default function Profile() {
     form.setValue("skills", transcript);
   };
 
-  if (isLoading || !userId) {
+  if (!userId) {
+    return (
+      <div className="min-h-screen flex items-center justify-center">
+        <Card className="w-full max-w-md mx-4">
+          <CardContent className="pt-6 text-center">
+            <p className="text-muted-foreground mb-4">Please complete onboarding first to access your profile.</p>
+            <Button onClick={() => window.location.href = "/onboarding"}>
+              Complete Onboarding
+            </Button>
+          </CardContent>
+        </Card>
+      </div>
+    );
+  }
+
+  if (isLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
