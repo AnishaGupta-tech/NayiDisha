@@ -1,0 +1,40 @@
+Build a simple MVP web app called "NayiDisha" to empower women (housewives and informal workers) by mapping their skills to income opportunities.
+
+Core Requirements:
+1. **Landing Page**  
+   - App name: NayiDisha  
+   - Vision statement: “To empower women to turn everyday skills into stable income and financial freedom.”  
+   - Simple CTA: "Get Started" button.
+
+2. **User Onboarding (Phase 1: Skill Mapping & Profiling)**  
+   - User enters details in text or voice (basic speech-to-text using Web Speech API).  
+   - Inputs: Name, Education Level, Skills (free text, e.g., "I like cooking, I studied till class 12").  
+   - Store user profile in a simple JSON or SQLite database.
+
+3. **Career Suggestions (Phase 2: Opportunity Access)**  
+   - Based on entered skills, suggest 2–3 career options.  
+   - Hardcode mappings for MVP (example: "cooking → tiffin service, catering, cooking classes"; "teaching → tutoring, daycare").  
+   - Display personalized dashboard showing:  
+       - Suggested careers  
+       - Women nearby (mock data with names, wards, skills)  
+       - Verified opportunities (mock database: e.g., Tailor → Fabric shop within 1 km, Tiffin service → Bulk order leads).  
+
+4. **Upskilling & Toolkit (Phase 3: Deep Support)**  
+   - For each career, provide resource links (YouTube tutorial links, sample flyer templates, simple text guides).  
+   - Example: Tiffin Service → "How to set up Google Business profile", "Sample Menu Flyer (PDF)", etc.  
+
+5. **Design**  
+   - Simple, mobile-friendly UI using TailwindCSS.  
+   - Clean navigation: Home | Profile | Opportunities | Toolkit  
+
+6. **Future hooks (not fully implemented, just placeholders for MVP):**  
+   - Employer partnerships  
+   - Community loans  
+   - Mentorship directory  
+
+Stack:  
+- Frontend: React + TailwindCSS  
+- Backend: Node.js (Express)  
+- Database: SQLite (for simplicity)  
+
+Deliver a single MVP project that can run directly on Replit, with working pages, mock data, and minimal dependencies. Focus on clarity and user flow, not full production polish.
